@@ -105,6 +105,9 @@ alias sysyadm="sudo -E yadm --yadm-dir /etc/yadm --yadm-data /usr/share/yadm"
 sysyadm clone -w / https://github.com/stilesdev/dotfiles-system --bootstrap
 ```
 
+### Finish encrypted setup
+If using encrypted drives, finish [configuring mkinitcpio and systemd-boot](https://wiki.archlinux.org/title/Dm-crypt/Encrypting_an_entire_system#Configuring_mkinitcpio_3).
+
 ### Reboot into the installed system
 ```
 exit
