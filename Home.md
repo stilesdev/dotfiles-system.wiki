@@ -39,6 +39,9 @@ Connect to a network:
 
 Verify internet connectivity by pinging any site before proceeding.
 
+### Full system encryption (optional)
+Follow [Encrypting and entire system](https://wiki.archlinux.org/title/Dm-crypt/Encrypting_an_entire_system#LVM_on_LUKS) if encryption is desired. Remember to use the LVM volumes created by this guide when creating filesystems below.
+
 ### Partition the drive
 Display detected drives using `fdisk -l`.
 
