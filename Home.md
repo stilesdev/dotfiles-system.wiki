@@ -91,7 +91,7 @@ swapon /dev/sda4
 
 ### Run the first setup script
 ```
-curl https://pkg.stiles.dev/arch-install.sh | bash -
+curl -L https://pkg.stiles.dev/arch-install.sh | bash -
 ```
 
 ### Chroot into the new system
