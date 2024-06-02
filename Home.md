@@ -111,7 +111,7 @@ arch-chroot /mnt
 ### Clone system dotfiles and run system bootstrap
 ```
 alias sysyadm="sudo -E yadm --yadm-dir /etc/yadm --yadm-data /usr/share/yadm"
-sysyadm clone -w / https://github.com/stilesdev/dotfiles-system --no-bootstrap
+sysyadm clone --no-checkout --no-bootstrap -w / https://github.com/stilesdev/dotfiles-system
 sysyadm checkout /
 sysyadm bootstrap
 ```
