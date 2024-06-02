@@ -17,6 +17,15 @@ Internet access is required during installation. If using a wired connection, co
 
 Connect the flash drive to the machine, and boot to the live media. Once booted, check that the system is booted in 64-bit UEFI mode using `cat /sys/firmware/efi/fw_platform_size`, which should return `64`.
 
+### Start tmux session
+It is recommended to run the remaining steps in tmux in case output needs to be scrolled back for review.
+
+Default tmux keys for copy mode:
+
+`C-b` then `[` enters copy mode. `Esc` exits copy mode.
+
+In copy mode, `space` starts a selection and `enter` copies the selection.
+
 ### Connect to Wi-Fi
 
 Run `iwctl` to configure Wi-Fi networks during setup.
