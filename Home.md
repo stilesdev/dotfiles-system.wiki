@@ -6,8 +6,7 @@ Arch Linux is installed by booting the target computer to an Arch livecd image (
 - [Arch Linux Downloads](https://www.archlinux.org/download/)
 - [Official Installation Guide](https://wiki.archlinux.org/index.php/Installation_guide)
 - Components:
-    - Network Manager: [netctl](https://wiki.archlinux.org/index.php/Netctl)
-    - DHCP Client: [dhcpcd](https://wiki.archlinux.org/index.php/Dhcpcd)
+    - Network Manager: [NetworkManager](https://wiki.archlinux.org/title/NetworkManager)
     - Boot Loader: [systemd-boot](https://wiki.archlinux.org/index.php/Systemd-boot)
 
 ## Installation Steps
