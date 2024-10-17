@@ -127,17 +127,8 @@ reboot
 ```
 
 ### Set up networking
-If using a wired connection, copy one of the example profiles from `/etc/netctl/examples` to `/etc/netctl` and modify it as needed.
+TODO: copy relevant instructions for ethernet and wifi from: https://wiki.archlinux.org/title/NetworkManager#Usage
 
-If using a wireless connection, run `wifi-menu -o` and follow the prompts to connect to the network and create the profile.
-
-To connect to the configured network on startup, run:
-```
-netctl enable <profile>
-netctl start <profile>
-systemctl enable --now dhcpcd.service
-resolvconf -u
-```
 
 ### Enable NTP service
 ```
