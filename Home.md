@@ -113,6 +113,7 @@ alias sysyadm="sudo -E yadm --yadm-dir /etc/yadm --yadm-data /usr/share/yadm"
 sysyadm clone --no-checkout --no-bootstrap -w / https://github.com/stilesdev/dotfiles-system
 sysyadm checkout /
 sysyadm bootstrap
+sysyadm remote set-url origin "git@github.com:stilesdev/dotfiles-system.git"
 ```
 
 ### Finish encrypted setup
